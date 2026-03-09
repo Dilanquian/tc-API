@@ -9,7 +9,7 @@
         public int Id { get; set; }
 
 
-        public string Categoryd { get; set; }
+        public string Name { get; set; }
 
         /*********************
          * Relationaships
