@@ -41,5 +41,8 @@ namespace API.Models
         public Category Category { get; set; }
 
 
+        public ICollection<Purchase> ListofPurchases {  get; set; }
+
+
     }
 }

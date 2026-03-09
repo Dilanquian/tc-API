@@ -1,4 +1,6 @@
-﻿namespace API.Models{
+﻿using System.ComponentModel.DataAnnotations.Schema;
+
+namespace API.Models{
 
     /// <summary>
     /// data realted  with the photos the user buy
@@ -25,13 +27,15 @@
         public  DateTime Date { get; set; }
 
         /// <summary>
-        /// available states related with a buy
+        /// state of the buy
         /// </summary>
 
-
+        [ForeignKey(nameof)]
 
         public State State { get; set; }
-}
+
+        pu
+} 
 
 
     public enum State{
