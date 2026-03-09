@@ -5,7 +5,9 @@
     /// </summary>
     public class Purchase {
 
-
+        /// <summary>
+        /// PK
+        /// </summary>
         public int Id { get; set; }
 
         /// <summary>

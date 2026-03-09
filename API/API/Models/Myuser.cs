@@ -39,9 +39,17 @@
 
         public string Phone { get; set; }
 
-        public string Photography { get; set; }
+      
 
         public string NIF { get; set; }
+
+        public string Cellphone { get; set; }
+
+
+        ///<summary>
+        ///
+        /// </summary>
+
 
     }
 }
