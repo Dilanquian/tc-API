@@ -1,55 +1,29 @@
-﻿namespace API.Models{
-
+﻿namespace API.Models
+{
     /// <summary>
     /// web shop user's
     /// </summary>
-    public class Myuser{
+    public class Myuser
+    {
+        public int Id { get; set; }
 
-        public int id { get; set; }
-
-       
-
-        public string name { get; set; }
         /// <summary>
         /// name of user
         /// </summary>
+        public string Name { get; set; } = string.Empty;
 
-        public string address { get; set; }
+        public string Address { get; set; } = string.Empty;
 
-        /// <summary>
-        /// address of user
-        /// </summary>
+        public string PostalCode { get; set; } = string.Empty;
 
-        public string postalCode { get; set; }
-        /// <summary>
-        /// coutry of user
-        /// </summary>
+        public string Country { get; set; } = string.Empty;
 
+        public string TaxNumber { get; set; } = string.Empty;
 
-        public string country { get; set; }
+        public string Phone { get; set; } = string.Empty;
 
-        /// <summary>
-        /// tax  number of user
-        /// </summary>
-   
+        public string Nif { get; set; } = string.Empty;
 
-
-        public string TaxNumber { get; set; }
-
-
-        public string Phone { get; set; }
-
-      
-
-        public string NIF { get; set; }
-
-        public string Cellphone { get; set; }
-
-
-        ///<summary>
-        ///
-        /// </summary>
-
-
+        public string Cellphone { get; set; } = string.Empty;
     }
 }

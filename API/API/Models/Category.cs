@@ -2,33 +2,29 @@
 
 namespace API.Models
 {
-    public class Category {
-
-
+    public class Category
+    {
         /// <summary>
-        /// 
+        /// Identificador único da categoria
         /// </summary>
-
-
         public int Id { get; set; }
-        /// <summary>
-        /// 
-        /// </summary>
 
-        [StringLength(50)]  //the max length of the text
-        [Required(ErrorMessage ="o nome da categoria é obrigatório")]  //error message if you do not write 
-        [Display(Name="Nome da categoria")]  //the name to show on screen 
+        /// <summary>
+        /// Nome descritivo da categoria
+        /// </summary>
+        [StringLength(50)]  // Define o limite máximo de caracteres
+        [Required(ErrorMessage = "O nome da categoria é obrigatório")]  // Validação de campo vazio
+        [Display(Name = "Nome da categoria")]  // Nome que aparece na interface (UI)
         public string Name { get; set; } = "";
 
         /*********************
-         * Relationaships
-         * */
+         * Relationships
+         *********************/
 
-        ///<sumamay>
-        ///lsit of photos that a category has
-        /// </sumamay>
-
-        public ICollection<Photography> Listofphotos { get; set; } = [];
+        /// <summary>
+        /// Lista de fotografias que pertencem a esta categoria
+        /// </summary>
+        public ICollection<Photography> ListOfPhotos { get; set; } = [];
 
     }
 }
